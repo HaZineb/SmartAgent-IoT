@@ -16,3 +16,8 @@ paho*-tcplocalhost*/
 # Fichiers temporaires du système
 .DS_Store
 Thumbs.db
+# Local credentials and course documents
+.env
+.env.*
+!.env.example
+*ENONCE_ETUDIANT*.pdf

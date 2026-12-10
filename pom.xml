@@ -17,9 +17,7 @@
     <name>SmartAgent-IoT</name>
 
     <modules>
-        <!-- À AJOUTER par la personne responsable du simulateur quand le dossier existera :
-             <module>sensor-simulator</module>
-             (Maven refuse de compiler si un module listé n'existe pas encore.) -->
+        <module>sensor-simulator</module>
         <module>agent-piece</module>
         <module>coordinateur</module>
     </modules>
